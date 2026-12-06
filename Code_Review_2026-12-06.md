@@ -30,7 +30,7 @@ No auth code, query layer, HTML renderer, CORS config, or Supabase rules exist, 
 
 | Severity | Location | Issue | Fix |
 | --- | --- | --- | --- |
-| Medium | README.md:1 | The public repo is a one-line title. The same owner has a later private TypeScript repo, `CorranForce/ai-clipping-ai-studio`, for the AI clipping product. Visitors can treat this empty public repo as that product. | Archive this repo, or replace the README with a short stub that says the application is not here. Do not copy the private app into this public repo. |
+| Medium | README.md:1 | The public repo is a one-line title. The same owner has a later private TypeScript repo, `CorranForce/ai-clipping-ai-studio`, for the AI clipping product. Visitors can treat this empty public repo as that product. Also flagged by White-Hat. | Archive this repo, or replace the README with a short stub that says the application is not here. Do not copy the private app into this public repo. |
 | Low | README.md:1 | No LICENSE file. A public repo with no license leaves reuse terms unset. | Add a LICENSE if the repo stays public. Archiving it removes the need. |
 | Low | README.md:1 | No `.gitignore` and no `.gitattributes`. History currently has no env files, build output, or large binaries. Nothing would block those on a later commit. | Add both files before the first application commit. Ignore env files, dependencies, and build output. Mark text files as text. |
 | Low | README.md:1 | No tests and no CI. GitHub Actions reports 0 workflows. There is no test directory and no package manifest. | Add a workflow when application code exists. Do not invent a test suite for this empty tree. |
@@ -47,7 +47,11 @@ No auth code, query layer, HTML renderer, CORS config, or Supabase rules exist, 
 
 ## White-Hat Security
 
-Pending White-Hat Security pass.
+Source: White-Hat Security pass, Dec 6, 2026 (read-only).
+
+Public. One commit and a one-line README. gitleaks found nothing.
+
+No security findings in this pass.
 
 Checked in this pass, with no secret values printed:
 
